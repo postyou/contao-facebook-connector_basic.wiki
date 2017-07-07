@@ -1,0 +1,1 @@
+Here you can download a pdf file, with setup instructions: [Link](https://www.postyou-digital.de/support/Einrichtung_Contao_Facebook_Connector.pdf) (only in german language) 
